@@ -1,0 +1,20 @@
+# Flutter
+app_contatti/.dart_tool/
+app_contatti/build/
+app_contatti/.flutter-plugins
+app_contatti/.flutter-plugins-dependencies
+app_contatti/.packages
+app_contatti/.pub-cache/
+app_contatti/.pub/
+app_contatti/android/.gradle/
+app_contatti/android/local.properties
+app_contatti/android/app/src/main/res/.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
