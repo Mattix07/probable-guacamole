@@ -30,4 +30,4 @@ class Contatto{
       'telefono': telefono,
     };
   }
-}
+} 
