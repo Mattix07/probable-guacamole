@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:app_contatti/web_api.dart';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -174,10 +176,10 @@ class _HomeScreenState extends State<HomeScreen>{
           },
           leading: CircleAvatar(
             radius: 20,
-            backgroundColor: Colors.yellow,
+            backgroundColor: Color(0xFF000000 | (Random().nextInt(0xFFFFFF))),
             child: Text(
-              contatto.cognome.substring(0, 1),
-              style: TextStyle(fontSize: 20),
+              (contatto.nome.substring(0, 1)+contatto.cognome.substring(0, 1)),
+              style: TextStyle(fontSize: 20, color: Colors.white),
             ),
           ),
           title: Column(
@@ -185,7 +187,7 @@ class _HomeScreenState extends State<HomeScreen>{
             children: [
               Text(
                 '${contatto.cognome} ${contatto.nome}',
-                style: TextStyle(fontSize: 20),
+                style: TextStyle(fontSize: 20, fontWeight: FontWeight.w900),
               ),
               Text(contatto.telefono),
             ],
